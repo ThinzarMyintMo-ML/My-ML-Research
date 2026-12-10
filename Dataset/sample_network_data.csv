@@ -1,0 +1,9 @@
+Protocol,Packet_Count,Byte_Count,Label
+TCP,120,45000,Benign
+UDP,80,25000,Benign
+TCP,950,850000,Attack
+UDP,780,620000,Attack
+TCP,150,52000,Benign
+UDP,890,710000,Attack
+TCP,200,60000,Benign
+UDP,100,30000,Benign
